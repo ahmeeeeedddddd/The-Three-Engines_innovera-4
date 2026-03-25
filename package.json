@@ -1,0 +1,21 @@
+{
+  "name": "innovera_4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@temporalio/activity": "^1.15.0",
+    "@temporalio/client": "^1.15.0",
+    "@temporalio/worker": "^1.15.0",
+    "express": "^5.2.1",
+    "json-rules-engine": "^7.3.1",
+    "redis": "^5.11.0"
+  }
+}
